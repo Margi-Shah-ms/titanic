@@ -1,4 +1,4 @@
-Video link here:  https://drive.google.com/file/d/11NWC0NSfY-75pIih-iWrulbrwitji_mH/view?usp=sharing
+Video link here: https://drive.google.com/file/d/11NWC0NSfY-75pIih-iWrulbrwitji_mH/view?usp=sharing
 
 # 🚢 Titanic Dataset — Exploratory Data Analysis
 
